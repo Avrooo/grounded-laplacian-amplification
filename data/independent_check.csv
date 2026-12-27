@@ -1,0 +1,8 @@
+check,cases,largest_difference,tolerance
+Figure 1 numbers,4,0.0,1e-09
+"exact amplification, random networks",375,8.109646953968763e-08,1e-07
+"three logarithmic bounds, 40 digits",190,9.212536303793727e-16,1e-09
+"tau by exhaustive search, n=10",300,0,0
+"alternating paths, 400 digits",54,2.0235848007141968e-15,1e-12
+overlapping branches: value and size limits,17,3.5547449542552048e-12,1e-07
+three-vertex safety region,400,6.661338147750939e-16,1e-09

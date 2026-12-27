@@ -1,0 +1,5 @@
+check,cases,failures
+condition,500,0
+formula,500,0
+nonnegative,500,0
+necessity,500,0

@@ -1,0 +1,14 @@
+check,cases,failures
+algorithm,3000,0
+class t*=0,1469,0
+t*=0: safe at six strengths,1469,0
+class threshold,1142,0
+"threshold: safe at upper, unsafe at lower",1142,0
+bound >= t*,1142,0
+bad first endpoint 1/1000: same threshold,1142,0
+class never,389,0
+never safe at six strengths,389,0
+"bound, floating point, n=10",100,0
+"bound, floating point, n=30",100,0
+"bound, floating point, n=100",100,0
+"closed form, three vertices",3721,0

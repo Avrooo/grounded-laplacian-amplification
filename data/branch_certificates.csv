@@ -1,0 +1,11 @@
+item,check,cases,failures,detail
+Theorem 5.1,certificate L=3 M=2 theta=1/2,1,0,"Gamma >= 0.4594; ln(kappa)=9.0; ratio to ln/4 0.204; 11 weighted vertices, 14 added edges"
+Theorem 5.1,certificate L=12 M=5 theta=1/2,1,0,"Gamma >= 1.9365; ln(kappa)=26.1; ratio to ln/4 0.297; 74 weighted vertices, 128 added edges"
+Theorem 5.1,certificate L=60 M=9 theta=1/2,1,0,"Gamma >= 11.8382; ln(kappa)=99.5; ratio to ln/4 0.476; 602 weighted vertices, 1132 added edges"
+Theorem 5.1,certificate L=60 M=14 theta=7/10,1,0,"Gamma >= 7.0619; ln(kappa)=58.0; ratio to ln/4 0.487; 902 weighted vertices, 1727 added edges"
+Theorem 5.1,certificate L=200 M=22 theta=7/10,1,0,"Gamma >= 25.4425; ln(kappa)=164.4; ratio to ln/4 0.619; 4602 weighted vertices, 8979 added edges"
+Theorem 5.1,certificate L=300 M=38 theta=4/5,1,0,"Gamma >= 26.6019; ln(kappa)=158.4; ratio to ln/4 0.672; 11702 weighted vertices, 23063 added edges"
+Theorem 5.1,certificate for random parameters,200,0,
+Theorem 7.3,safe for all weights iff every added edge satisfies the proportionality condition,1500,0,"847 satisfy it, 653 do not"
+Theorem 3.3,chain estimate Gamma >= 1+s/2 with ln(kappa) <= ln 2+(4s+3)ln(1/eps),24,0,s = 1..8
+Example 7.12,"three vertices, h=1, k12=1, added 13 and 23: safe iff both 0 or both >= 1",169,0,grid of weights 0..3
